@@ -29,7 +29,7 @@ This bot supports:
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/itsfizys/AeroX-CV2-Music-Bot.git
+   git clone https://github.com/shinoholic/AeroX-CV2-Music-Bot.git
    cd AeroX-CV2-Music-Bot
    ```
 
@@ -145,8 +145,8 @@ Contributions are welcome. To contribute:
 
 ## Support
 
-- Discord: `itsfizys`
-- Portfolio: https://itsfiizys.com
+- Discord: `shinoholic`
+- Portfolio: https://shino.bond
 - Community server: https://discord.gg/8wfT8SfB5Z
 
 ## License
